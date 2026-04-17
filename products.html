@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品分类 - Glow Beauty</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF85A2',
+                        secondary: '#FFB6C1',
+                        accent: '#F8BBD0',
+                        light: '#FFF5F7',
+                        dark: '#5D4037'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+            }
+            .bg-gradient-soft {
+                background: linear-gradient(135deg, #FFF5F7 0%, #FFE6EF 100%);
+            }
+            .hover-lift {
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            .hover-lift:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            }
+        }
+    </style>
+</head>
+<body class="bg-light text-dark">
+    <!-- 导航栏 -->
+    <nav class="fixed top-0 left-0 right-0 bg-white bg-opacity-90 backdrop-blur-sm shadow-sm z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-primary">Glow Beauty</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-dark hover:text-primary transition-colors">首页</a>
+                <a href="products.html" class="text-primary font-semibold">产品分类</a>
+                <a href="about.html" class="text-dark hover:text-primary transition-colors">关于我们</a>
+                <a href="contact.html" class="text-dark hover:text-primary transition-colors">联系我们</a>
+            </div>
+            <button class="md:hidden text-dark focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 页面标题 -->
+    <header class="pt-24 pb-12 bg-gradient-soft">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold mb-4 text-shadow">
+                <span class="text-primary">护肤</span>产品分类
+            </h1>
+            <p class="text-lg text-gray-600">
+                了解不同护肤产品的使用方法和代表性品牌，找到适合你的护肤方案
+            </p>
+        </div>
+    </header>
+
+    <!-- 产品详情 -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <!-- 爽肤水 -->
+            <div id="toner" class="mb-20">
+                <h2 class="text-3xl font-bold mb-8 flex items-center">
+                    <div class="w-12 h-12 rounded-full bg-accent flex items-center justify-center mr-4">
+                        <i class="fa fa-tint text-2xl text-primary"></i>
+                    </div>
+                    爽肤水
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-xl font-semibold mb-4 text-primary">使用方法</h3>
+                        <ol class="space-y-3 text-gray-600">
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">1</span>
+                                <span>洁面后，用化妆棉蘸取适量爽肤水</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">2</span>
+                                <span>轻轻擦拭面部，避开眼部区域</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">3</span>
+                                <span>可以轻拍至完全吸收，或等待自然干燥</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">4</span>
+                                <span>之后进行后续的护肤步骤</span>
+                            </li>
+                        </ol>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-xl font-semibold mb-4 text-primary">代表性品牌</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center p-3 border-b border-gray-100">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=SK-II%20facial%20treatment%20essence%20bottle&image_size=square" alt="SK-II神仙水" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">SK-II 神仙水</h4>
+                                    <p class="text-sm text-gray-600">富含PITERA™，改善肌肤质地</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 border-b border-gray-100">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Estee%20Lauder%20toner%20bottle&image_size=square" alt="雅诗兰黛爽肤水" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">雅诗兰黛 微精华露</h4>
+                                    <p class="text-sm text-gray-600">深层补水，提亮肤色</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Shiseido%20toner%20bottle&image_size=square" alt="资生堂爽肤水" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">资生堂 红腰子精华水</h4>
+                                    <p class="text-sm text-gray-600">增强肌肤免疫力</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 乳液 -->
+            <div id="lotion" class="mb-20">
+                <h2 class="text-3xl font-bold mb-8 flex items-center">
+                    <div class="w-12 h-12 rounded-full bg-accent flex items-center justify-center mr-4">
+                        <i class="fa fa-leaf text-2xl text-primary"></i>
+                    </div>
+                    乳液
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-xl font-semibold mb-4 text-primary">使用方法</h3>
+                        <ol class="space-y-3 text-gray-600">
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">1</span>
+                                <span>爽肤后，取适量乳液于掌心</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">2</span>
+                                <span>均匀涂抹于面部和颈部</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">3</span>
+                                <span>用指腹轻轻按摩至完全吸收</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">4</span>
+                                <span>白天可后续使用防晒霜</span>
+                            </li>
+                        </ol>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-xl font-semibold mb-4 text-primary">代表性品牌</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center p-3 border-b border-gray-100">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Lancome%20lotion%20bottle&image_size=square" alt="兰蔻乳液" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">兰蔻 水份缘舒缓乳液</h4>
+                                    <p class="text-sm text-gray-600">深层保湿，舒缓肌肤</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 border-b border-gray-100">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Clarins%20lotion%20bottle&image_size=square" alt="娇韵诗乳液" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">娇韵诗 恒润奇肌保湿乳液</h4>
+                                    <p class="text-sm text-gray-600">持久保湿，改善肌肤弹性</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Shiseido%20lotion%20bottle&image_size=square" alt="资生堂乳液" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">资生堂 悦薇珀翡紧颜亮肤乳</h4>
+                                    <p class="text-sm text-gray-600">紧致肌肤，提亮肤色</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 面霜 -->
+            <div id="cream" class="mb-20">
+                <h2 class="text-3xl font-bold mb-8 flex items-center">
+                    <div class="w-12 h-12 rounded-full bg-accent flex items-center justify-center mr-4">
+                        <i class="fa fa-snowflake-o text-2xl text-primary"></i>
+                    </div>
+                    面霜
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-xl font-semibold mb-4 text-primary">使用方法</h3>
+                        <ol class="space-y-3 text-gray-600">
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">1</span>
+                                <span>精华后，取适量面霜于掌心</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">2</span>
+                                <span>双手合十预热面霜</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">3</span>
+                                <span>均匀涂抹于面部和颈部</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">4</span>
+                                <span>用指腹轻轻按摩至完全吸收</span>
+                            </li>
+                        </ol>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-xl font-semibold mb-4 text-primary">代表性品牌</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center p-3 border-b border-gray-100">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=La%20Mer%20cream%20jar&image_size=square" alt="海蓝之谜面霜" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">海蓝之谜 精华面霜</h4>
+                                    <p class="text-sm text-gray-600">深层滋养，修护肌肤</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 border-b border-gray-100">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Estee%20Lauder%20cream%20jar&image_size=square" alt="雅诗兰黛面霜" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">雅诗兰黛 多效智妍面霜</h4>
+                                    <p class="text-sm text-gray-600">全方位抗老，提亮肤色</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=SK-II%20cream%20jar&image_size=square" alt="SK-II面霜" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">SK-II 大红瓶面霜</h4>
+                                    <p class="text-sm text-gray-600">紧致肌肤，改善细纹</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 精华 -->
+            <div id="serum" class="mb-20">
+                <h2 class="text-3xl font-bold mb-8 flex items-center">
+                    <div class="w-12 h-12 rounded-full bg-accent flex items-center justify-center mr-4">
+                        <i class="fa fa-star text-2xl text-primary"></i>
+                    </div>
+                    精华
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-xl font-semibold mb-4 text-primary">使用方法</h3>
+                        <ol class="space-y-3 text-gray-600">
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">1</span>
+                                <span>爽肤后，取适量精华于掌心</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">2</span>
+                                <span>均匀涂抹于面部和颈部</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">3</span>
+                                <span>用指腹轻轻按摩至完全吸收</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">4</span>
+                                <span>之后使用乳液或面霜</span>
+                            </li>
+                        </ol>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-xl font-semibold mb-4 text-primary">代表性品牌</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center p-3 border-b border-gray-100">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Estee%20Lauder%20serum%20bottle&image_size=square" alt="雅诗兰黛精华" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">雅诗兰黛 小棕瓶精华</h4>
+                                    <p class="text-sm text-gray-600">夜间修护，抗老紧致</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 border-b border-gray-100">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=SK-II%20serum%20bottle&image_size=square" alt="SK-II精华" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">SK-II 小灯泡精华</h4>
+                                    <p class="text-sm text-gray-600">美白淡斑，提亮肤色</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Lancome%20serum%20bottle&image_size=square" alt="兰蔻精华" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">兰蔻 小黑瓶精华</h4>
+                                    <p class="text-sm text-gray-600">修护肌底，提升肌肤弹性</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 面膜 -->
+            <div id="mask" class="mb-12">
+                <h2 class="text-3xl font-bold mb-8 flex items-center">
+                    <div class="w-12 h-12 rounded-full bg-accent flex items-center justify-center mr-4">
+                        <i class="fa fa-moon-o text-2xl text-primary"></i>
+                    </div>
+                    面膜
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-xl font-semibold mb-4 text-primary">使用方法</h3>
+                        <ol class="space-y-3 text-gray-600">
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">1</span>
+                                <span>洁面后，取出面膜并展开</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">2</span>
+                                <span>将面膜贴合于面部，调整位置</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">3</span>
+                                <span>静置15-20分钟</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">4</span>
+                                <span>取下面膜，轻轻按摩剩余精华至吸收</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center mr-3 flex-shrink-0">5</span>
+                                <span>可后续使用乳液或面霜</span>
+                            </li>
+                        </ol>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-xl font-semibold mb-4 text-primary">代表性品牌</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center p-3 border-b border-gray-100">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=SK-II%20face%20mask&image_size=square" alt="SK-II面膜" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">SK-II 前男友面膜</h4>
+                                    <p class="text-sm text-gray-600">即时提亮，改善肌肤状态</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 border-b border-gray-100">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Estee%20Lauder%20face%20mask&image_size=square" alt="雅诗兰黛面膜" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">雅诗兰黛 钢铁侠面膜</h4>
+                                    <p class="text-sm text-gray-600">密集修护，深层滋养</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Lancome%20face%20mask&image_size=square" alt="兰蔻面膜" class="w-16 h-16 object-cover rounded-md mr-4">
+                                <div>
+                                    <h4 class="font-semibold">兰蔻 小黑瓶肌底液面膜</h4>
+                                    <p class="text-sm text-gray-600">修护肌底，提升肌肤弹性</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Glow Beauty</h3>
+                    <p class="text-gray-400">
+                        专业的女性护肤指南，帮助你发现独特的美丽。
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">快速链接</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-primary transition-colors">首页</a></li>
+                        <li><a href="products.html" class="hover:text-primary transition-colors">产品分类</a></li>
+                        <li><a href="about.html" class="hover:text-primary transition-colors">关于我们</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition-colors">联系我们</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">产品分类</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="products.html#toner" class="hover:text-primary transition-colors">爽肤水</a></li>
+                        <li><a href="products.html#lotion" class="hover:text-primary transition-colors">乳液</a></li>
+                        <li><a href="products.html#cream" class="hover:text-primary transition-colors">面霜</a></li>
+                        <li><a href="products.html#serum" class="hover:text-primary transition-colors">精华</a></li>
+                        <li><a href="products.html#mask" class="hover:text-primary transition-colors">面膜</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">联系我们</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fa fa-envelope mr-2"></i>
+                            <span>contact@glowbeauty.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa fa-phone mr-2"></i>
+                            <span>+86 123 4567 8910</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa fa-map-marker mr-2"></i>
+                            <span>北京市朝阳区护肤大道123号</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Glow Beauty. 保留所有权利。</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
